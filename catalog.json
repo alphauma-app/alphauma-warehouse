@@ -1,14 +1,3 @@
 {
- "items": [
-  {
-   "id": "6dd1a334284e6b1716f6dc8b4c7e3604",
-   "moduleId": "0000000000000000000000000T",
-   "name": "實測項目",
-   "author": "alphaUMa 測試",
-   "fingerprint": "e6cce5cba45020d59c3dbef4b2334386454ca275da66a4a4bccdd6f4c81a335e",
-   "file": "testfile0000000000",
-   "ranked": false,
-   "at": 1798125679
-  }
- ]
+ "items": []
 }
